@@ -1,25 +1,52 @@
+# UnBrush the Past
 
-Installation information
-=======
+A Minecraft archaeology expansion focused on discovering, cataloging, and preserving forgotten relics.
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+The world is filled with remnants of civilizations long gone. Beneath suspicious sands and buried ruins lie artifacts waiting to be uncovered. Discover relics, record them in your personal archive, and uncover the stories hidden beneath the surface.
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
+## Features
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
+* Discover unique relics through archaeology
+* Persistent relic archive tracking
+* Relic metadata including rarity and discovery information
+* Custom relic tooltips and descriptions
+* Advancement-based discovery notifications
+* Archaeology loot integration
 
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
+## Current Relics
 
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+* **Ancient Coin** — Common
+* **Runic Pouch** — Uncommon
+* **Cracked Crown** — Epic
+
+More relics, discovery methods, and archive features are planned.
+
+## Development
+
+### Requirements
+
+* Minecraft 26.1.2
+* NeoForge 26.1.2.87
+* Java 21
+
+### Building
+
+Clone the repository and run:
+
+```bash
+./gradlew build
+```
+
+The compiled mod will be available in:
+
+```text
+build/libs/
+```
+
+## License
+
+All Rights Reserved
+
+## Credits
+
+Created by Will_Thundrr
