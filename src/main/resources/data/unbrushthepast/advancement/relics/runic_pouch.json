@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:adventure/root",
+  "display": {
+    "icon": {
+      "id": "unbrushthepast:runic_pouch"
+    },
+    "title": {
+      "text": "Runic Pouch Discovered"
+    },
+    "description": {
+      "text": "A forgotten relic has been added to your archive."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "discovered": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "unbrushthepast:runic_pouch"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

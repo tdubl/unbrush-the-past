@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:adventure/root",
+  "display": {
+    "icon": {
+      "id": "unbrushthepast:ancient_coin"
+    },
+    "title": {
+      "text": "Ancient Coin Discovered"
+    },
+    "description": {
+      "text": "A forgotten relic has been added to your archive."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "discovered": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "unbrushthepast:ancient_coin"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
